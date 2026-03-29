@@ -37,7 +37,7 @@ y_pred_train = pipeline1.predict(X_train) # predict on training data (used to de
 
 pipeline2 = Pipeline([
     ('scaler', StandardScaler()), # step 1: same scaling as pipeline1
-    ('clf', RandomForestClassifier()) # step 2: ensemble of decision trees
+    ('clf', RandomForestClassifier(random_state=42)) # step 2: ensemble of decision trees
     ])
 pipeline2.fit(X_train, y_train)  # train pipeline on training data only
 y_pred_test2 = pipeline2.predict(X_test)  # predict on unseen test data
