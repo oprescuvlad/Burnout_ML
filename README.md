@@ -23,7 +23,7 @@ Both models are wrapped in a sklearn Pipeline with StandardScaler:
 | Model | Accuracy |
 |---|---|
 | Logistic Regression | ~80% |
-| Random Forest | ~66% |
+| Random Forest | ~72% |
 --
 Visualizations
 The project generates 5 pop-up charts at runtime:
