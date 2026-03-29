@@ -1,0 +1,29 @@
+column_name,description,type
+age,Age in years,integer
+tenure_years,Years in current role/company,float
+work_hours_per_week,Average weekly work hours,integer
+overtime_hours_per_week,Average overtime hours per week,integer
+night_shifts_per_month,Night shifts per month,integer
+weekend_shifts_per_month,Weekend shifts per month,integer
+breaks_per_day,Number of breaks per workday,integer
+avg_break_minutes,Average minutes per break,integer
+task_load_score,"Perceived task load (1=low, 10=high)",integer
+deadline_pressure_score,"Deadline pressure (1=low, 10=high)",integer
+role_clarity_score,"Role clarity (1=low, 10=high)",integer
+job_control_score,"Control/autonomy at work (1=low, 10=high)",integer
+manager_support_score,"Manager support (1=low, 10=high)",integer
+coworker_support_score,"Coworker support (1=low, 10=high)",integer
+communication_quality_score,"Communication quality (1=low, 10=high)",integer
+job_security_score,"Perceived job security (1=low, 10=high)",integer
+harassment_incidents_last_12m,Harassment incidents in last 12 months,integer
+conflict_frequency_score,"Conflict frequency (1=low, 10=high)",integer
+recognition_score,"Recognition for work (1=low, 10=high)",integer
+fairness_score,"Perceived fairness (1=low, 10=high)",integer
+sleep_hours_avg,Average sleep hours per night,float
+sleep_quality_score,"Sleep quality (1=low, 10=high)",integer
+days_off_per_month,Days off per month,integer
+exercise_days_per_week,Exercise days per week,integer
+commute_minutes_per_day,Daily commute minutes,integer
+screen_time_after_work_hours,Hours of screen time after work,float
+caffeine_drinks_per_day,Caffeinated drinks per day,integer
+high_stress_risk,"Target label: 1=high stress risk, 0=not high stress risk",binary
